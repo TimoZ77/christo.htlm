@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Christopher Drexler - Offizielle Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            text-align: center;
+            background: linear-gradient(90deg, #2193b0, #6dd5ed);
+            color: #fff;
+            padding: 2rem 1rem 1rem 1rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        header h1 {
+            margin-bottom: 0.2em;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            animation: fadeInDown 1s;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin-top: 0;
+            font-style: italic;
+        }
+
+        nav {
+            margin: 2rem auto 0 auto;
+            max-width: 600px;
+            display: flex;
+            justify-content: center;
+            gap: 1em;
+        }
+        nav button {
+            background: #6dd5ed;
+            border: none;
+            padding: 0.7em 1.5em;
+            font-size: 1rem;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: background 0.3s, color 0.3s;
+            color: #333;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        nav button.active, nav button:hover {
+            background: #2193b0;
+            color: #fff;
+        }
+
+        .tab-content {
+            display: none;
+            max-width: 700px;
+            margin: 2rem auto;
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 4px 16px rgba(33,147,176,0.07);
+            padding: 2rem 2.5rem;
+            animation: fadeIn 0.7s;
+        }
+        .tab-content.active {
+            display: block;
+        }
+
+        ul {
+            padding-left: 1.3rem;
+        }
+        .fact {
+            margin: 1.2em 0;
+            padding: 1em;
+            background: #cfdef3;
+            border-left: 5px solid #2193b0;
+            border-radius: 8px;
+            transition: box-shadow 0.3s;
+        }
+        .fact:hover {
+            box-shadow: 0 0 10px #6dd5ed;
+        }
+        .philosophy {
+            font-style: italic;
+            color: #5a7d91;
+            background: #e0eafc;
+            border-left: 4px solid #6dd5ed;
+            margin-top: 2em;
+            padding: 1em 1.5em;
+            border-radius: 8px;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to   { opacity: 1; transform: translateY(0);}
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to   { opacity: 1; }
+        }
+
+        @media (max-width: 600px) {
+            .tab-content { padding: 1rem; }
+            nav { flex-direction: column; gap: 0.5em; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Christopher Drexler</h1>
+        <p>Ein Leben zwischen Rhabarber, Blumen und Zügen</p>
+    </header>
+    <nav>
+        <button class="active" onclick="showTab('hobbys')">Hobbys</button>
+        <button onclick="showTab('essen')">Lieblingsessen</button>
+        <button onclick="showTab('beziehung')">Beziehungsstatus</button>
+        <button onclick="showTab('beruf')">Beruf</button>
+        <button onclick="showTab('fakten')">Fakten & Philosophie</button>
+    </nav>
+
+    <section id="hobbys" class="tab-content active">
+        <h2>Hobbys</h2>
+        <ul>
+            <li><b>Train-Spotter:</b> Christopher liebt es, seltene Züge zu beobachten und zu fotografieren. Er kennt sämtliche Fahrpläne auswendig und träumt davon, eines Tages einen historischen Dampfzug zu fahren.</li>
+            <li><b>Blumen pflücken:</b> Seine Begeisterung für die Natur zeigt sich beim Sammeln wilder Blumen. Kein Strauß ist ihm zu bunt, keine Blume zu unscheinbar.</li>
+            <li><b>Hobby Horsing:</b> Mit Leidenschaft nimmt er an Hobby-Horsing-Turnieren teil und trainiert dafür regelmäßig im heimischen Garten. Seine Lieblingsdisziplin ist der kreative Freestyle.</li>
+        </ul>
+        <div class="fact">
+            <b>Fun Fact:</b> Christopher hat eine Sammlung von über 150 Zugtickets aus verschiedenen Ländern.
+        </div>
+    </section>
+
+    <section id="essen" class="tab-content">
+        <h2>Lieblingsessen</h2>
+        <p>Christopher ist ein echter Genießer, wenn es um Rhabarber geht. Ob als Kompott, im Kuchen oder frisch aus dem Garten – Rhabarber ist für ihn der Inbegriff von Genuss.</p>
+        <div class="fact">
+            <b>Geheimtipp:</b> Christophers selbstgebackener Rhabarberkuchen ist legendär unter seinen Freunden.
+        </div>
+    </section>
+
+    <section id="beziehung" class="tab-content">
+        <h2>Beziehungsstatus</h2>
+        <p>Christopher befindet sich in einer glücklichen Beziehung. Gemeinsam mit seiner Partnerin teilt er die Leidenschaft für die Natur und spontane Zugreisen.</p>
+        <div class="fact">
+            <b>Gemeinsame Hobbys:</b> Zusammen besuchen sie botanische Gärten und veranstalten Picknicks an abgelegenen Bahnhöfen.
+        </div>
+    </section>
+
+    <section id="beruf" class="tab-content">
+        <h2>Beruf</h2>
+        <p>Als Landschaftsgärtner bringt Christopher täglich die Natur zum Blühen. Er plant, gestaltet und pflegt grüne Oasen – vom kleinen Vorgarten bis hin zu weitläufigen Parks.</p>
+        <div class="fact">
+            <b>Berufsmotto:</b> „Jede Blume erzählt eine Geschichte.“</b>
+        </div>
+    </section>
+
+    <section id="fakten" class="tab-content">
+        <h2>Weitere Fakten & Philosophie</h2>
+        <ul>
+            <li>Christopher glaubt, dass jeder Tag ein bisschen besser wird, wenn man ihn mit einem Spaziergang beginnt.</li>
+            <li>Sein Lieblingszitat: „Das Leben ist wie ein Zug – manchmal fährt er schneller, manchmal langsamer, aber immer vorwärts.“</li>
+            <li>Er spricht fließend Deutsch, ein wenig Niederländisch und kann in Morsezeichen seinen Namen senden.</li>
+            <li>Er besitzt einen kleinen Schrebergarten, in dem er seltene Kräuter und Blumen züchtet.</li>
+            <li>Wenn er nicht arbeitet, trifft man ihn oft bei Sonnenaufgang an alten Bahnhöfen.</li>
+            <li>Christopher engagiert sich für den Umweltschutz und organisiert regelmäßig Clean-Up-Aktionen in seiner Gemeinde.</li>
+        </ul>
+        <div class="philosophy">
+            „Wahre Schönheit liegt im Detail – sei es die feine Struktur eines Blütenblatts oder das leise Rattern eines Zuges am Horizont. Das Leben schenkt uns täglich kleine Wunder, wir müssen nur hinsehen.“
+        </div>
+    </section>
+
+    <script>
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('nav button').forEach(el => el.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            const buttons = document.querySelectorAll('nav button');
+            const tabs = ['hobbys', 'essen', 'beziehung', 'beruf', 'fakten'];
+            tabs.forEach((tab, idx) => {
+                if(tab === tabId) buttons[idx].classList.add('active');
+            });
+        }
+    </script>
+</body>
+</html>
